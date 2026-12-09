@@ -1,5 +1,4 @@
 def matrix_input():
-    print(" ")
     print("===================================")
     print(" ")
     print("Matrix A:")
@@ -48,7 +47,8 @@ def matrix_result():
     return matrix_result
 
 def main():
-    global a11, a12, a21, a22, b11, b12, b21, b22
+    global a11, a12, a21, a22
+    global b11, b12, b21, b22
     global c11, c12, c21, c22
     (a11, a12, a21, a22, b11, b12, b21, b22) = matrix_input()
     matrix_represent()

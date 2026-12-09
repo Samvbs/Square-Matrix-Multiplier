@@ -1,5 +1,4 @@
 def matrix_input():
-    print(" ")
     print("===================================")
     print(" ")
     print("Matrix A:")
@@ -12,7 +11,7 @@ def matrix_input():
     a31 = int(input("Enter a\u2083\u2081: "))
     a32 = int(input("Enter a\u2083\u2082: "))
     a33 = int(input("Enter a\u2083\u2083: "))
-    print()
+    print(" ")
     print("Matrix B:")
     b11 = int(input("Enter a\u2081\u2081: "))
     b12 = int(input("Enter a\u2081\u2082: "))
