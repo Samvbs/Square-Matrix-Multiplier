@@ -3,7 +3,7 @@ from  modules import Order3
 from modules import Order4
 
 print("===================================")
-print("Square Matrix Calculator")
+print("Square Matrix Multiplier")
 print("===================================")
 a = int(input("Choose Order (2 - 4): "))
 if a==2:
